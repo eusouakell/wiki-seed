@@ -33,6 +33,14 @@ Outras pessoas contribuindo: dono por página, revisão antes de aceitar mudanç
 
 Veja `RESOURCES.md` para coleções de aprofundamento (frontend, tipografia, acessibilidade, etc.).
 
+### Quando vale apertar o processo
+
+Não são pré-requisitos do workshop. Adote cada mudança quando aparecer o problema que ela resolve:
+
+- **Quando entradas reais começarem a exigir as mesmas perguntas**, teste um briefing curto como ficha de entrada para projetos ou ingestões que precisem dele. Use duas ou três rodadas para descobrir quais campos evitam retrabalho: contexto e fontes, objetivo do trabalho e da comunicação, como saber se deu certo e, se for conteúdo, tom, enfoque e história acordada. Não exija tudo de uma fonte simples.
+- **Quando briefs incompletos gerarem idas e vindas**, devolva sempre com três coisas: o que falta, como deve vir e um exemplo. Ex.: "Falta o critério de sucesso. Mande uma frase com o resultado verificável. Ex.: nenhuma referência à Joana no texto visível do portfólio da Lia."
+- **Quando uma recusa com consequência precisar ser revisada**, registre no corpo da entrada em `concepts/log.md` quem decidiu (`decided_by: regra | modelo | pessoa`), qual limite estava em jogo e o que sustentou a decisão. Comece por recusas que afetam publicação, acesso a dados ou mudanças difíceis de desfazer. Mantenha o cabeçalho do log e não crie registro extra para recusas triviais.
+
 ### Evolução possível: banco de dados com Prisma ORM
 
 Ideia para depois, **não faz parte da trilha da aula**. A trilha continua em Markdown puro, sem instalar nada.

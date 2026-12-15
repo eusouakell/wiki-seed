@@ -10,6 +10,8 @@ timestamp: 2026-11-24T12:00:00Z
 
 Rode ao terminar um trabalho com a wiki ("fechar sessão", "terminei").
 
+**O que não faz:** Não apaga nem move arquivos; propõe o que vale guardar e só grava o que a pessoa aprovar.
+
 ## O que fazer
 
 1. Liste os arquivos criados ou alterados na conversa e confirme, abrindo cada um, que o conteúdo está lá
@@ -34,6 +36,8 @@ Registre em `concepts/log.md`:
 ## Saída
 
 Resumo curto: o que foi criado, o que foi alterado, o que foi guardado e o que ficou pendente.
+
+Separe o que o agente observou do que um check registrou. Cite o arquivo que reabriu e o que viu; se rodou um check, informe qual e o resultado. Se não rodou, diga isso. Encontrar uma alteração no arquivo não comprova que ela funciona.
 
 ---
 

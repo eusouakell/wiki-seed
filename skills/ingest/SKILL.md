@@ -10,6 +10,8 @@ timestamp: 2026-11-24T12:00:00Z
 
 Lê arquivos de `raw/` e cria ou atualiza páginas em `concepts/`, dentro do contexto correspondente.
 
+**O que não faz:** Não edita `raw/`, não responde consultas nem decide o que guardar de uma conversa.
+
 ## Progressive disclosure
 
 1. Leia `concepts/index.md` para saber quais contextos existem

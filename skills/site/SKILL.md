@@ -10,6 +10,8 @@ timestamp: 2026-11-25T12:00:00Z
 
 O site em `site/` vem com uma persona fictícia ("Joana"). Esta skill troca esse conteúdo de exemplo pelo que a wiki sabe sobre a pessoa. Só texto muda: HTML estrutural, CSS, JS e imagens ficam como estão.
 
+**O que não faz:** Não publica, não muda o visual e não inventa dados que faltam na wiki.
+
 ## Páginas cobertas
 
 `index.html` (inclui o bloco Sobre, que é uma âncora da home, e o bloco Ferramentas que eu uso), `projetos.html` e cada `projeto-*.html`. Se o site ainda tiver um `sobre.html` separado, trate-o igual. Cubra também o rodapé de cada página.

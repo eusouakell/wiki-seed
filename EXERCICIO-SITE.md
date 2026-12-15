@@ -24,13 +24,15 @@ Antes: repositório criado a partir do template e um agente configurado (veja `o
 
 ## Checklist
 
-- [ ] Nenhum nome, empresa, depoimento ou e-mail do exemplo visível, a não ser marcado `[FALTA]`
-- [ ] Todo fato do site existe na wiki (inclusive redes sociais e rodapé: nome, frase, e-mail, ©, links)
-- [ ] Nenhum link de rede social aponta para o perfil do exemplo ou de terceiros (ou é `#` com `[FALTA]`)
-- [ ] Sem telefone ou endereço que você não pediu
-- [ ] Foto e imagens do exemplo trocadas (ou você decidiu manter)
-- [ ] Menus que levavam a seções removidas revisados
-- [ ] Visual e estrutura intactos
+Use o mesmo checklist no exercício e nos dois modos do [piloto](ENSAIO.md#protocolo-de-medição-manual-vs-wiki-seed). Abra a home e as páginas em escopo no navegador. Marque aprovado ou reprovado por item; o site só passa com todos os itens aprovados.
+
+- [ ] **Fatos conferidos.** Nome, cargo, apresentação, Sobre, projetos e dados do rodapé batem com a fonte. Na wiki-seed, confira também se esses fatos chegaram ao site pela wiki e se a wiki bate com a fonte.
+- [ ] **Lacunas sem invenção.** Se faltar um dado para um campo mantido no site, use `[FALTA: campo]` (ou placeholder neutro quando a lacuna for de imagem). Se o dado estiver na fonte e fizer parte do escopo, deixar `[FALTA]` reprova. Não invente texto, legendas, resultados ou dados de contato.
+- [ ] **Sem texto da persona de exemplo.** Não sobraram nome, empresas, depoimentos, projetos, e-mail ou outros dados da Joana, inclusive em textos alternativos e no rodapé.
+- [ ] **Sem imagens da persona de exemplo.** Retrato, logos e imagens de projetos do exemplo foram substituídos por elementos sustentados pela fonte, removidos ou trocados por placeholders neutros.
+- [ ] **Contatos e redes conferidos.** Telefone e endereço só aparecem se autorizados e constarem na fonte. Links de redes e e-mails não apontam para a Joana nem para terceiros sem relação com a fonte; se não houver destino válido, remova o link ou deixe a lacuna explícita sem destino ativo.
+- [ ] **Links e navegação funcionam.** Confira menus, âncoras, cartões e links do rodapé; nenhum aponta para página quebrada, seção removida ou destino de exemplo.
+- [ ] **Layout intacto.** O visual e a estrutura do template foram preservados. Confira em tela larga e estreita se o novo conteúdo cabe e se as páginas continuam legíveis e navegáveis.
 
 ## Este exercício é um roteiro com revisão obrigatória
 
@@ -38,4 +40,4 @@ A operação site é uma primeira versão que você revisa: não espere um site 
 
 ## Como foi testado
 
-Veja a seção "Exercício PDF → site" em `ENSAIO.md`, com o resultado e os limites.
+Veja o [ensaio exploratório](ENSAIO.md#exercício-pdf--site-25112026), com o resultado e os limites, e o [protocolo de medição](ENSAIO.md#protocolo-de-medição-manual-vs-wiki-seed), ainda sem resultado comparativo.

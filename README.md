@@ -143,9 +143,9 @@ Material de apoio do workshop: [LLM Wiki: do contexto ao portfólio](docs/LLM_Wi
 
 A wiki começa com exemplo e overview.  
 Depois da ingestão, `concepts/` tem páginas, `index.md` e `log.md` atualizados.  
-O site atual mostra o exemplo fictício do ensaio (Joana Teste), preenchido a partir da wiki. Para trocar esse conteúdo pelo seu, a partir do PDF do LinkedIn, siga `EXERCICIO-SITE.md`.
+O site atual mostra o exemplo fictício do ensaio (Joana Teste), preenchido a partir da wiki. Para trocar esse conteúdo pelo seu, a partir do PDF do LinkedIn, siga o [exercício PDF → site](EXERCICIO-SITE.md).
 
-Veja o mockup em `site/index.html`.
+Veja o mockup em `site/index.html`. O [protocolo de medição](ENSAIO.md#protocolo-de-medição-manual-vs-wiki-seed) mostra como comparar o mesmo exercício manualmente e com a wiki-seed. O ensaio exploratório registra o que aconteceu; ainda não há resultado comparativo nem ganho de tempo medido.
 
 ## Para continuar depois
 

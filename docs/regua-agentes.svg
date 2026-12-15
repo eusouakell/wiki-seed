@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 964" width="660" height="964" role="img" aria-labelledby="title desc">
+<title id="title">Do sinal à ação: o que avaliar em cada etapa</title>
+<desc id="desc">Sinal e momento: checagem por código. Decisão: classificador para casos repetidos ou LLM como juiz para avaliar contexto. Limite: código para regras escritas e pessoa para casos de alto impacto. Destino: código para rota e visibilidade definidas. Avaliadores sugeridos, não implementados no seed.</desc>
+<rect x="0" y="0" width="660" height="964" rx="24" fill="#f8f3f2" stroke="none"/>
+<rect x="13" y="13" width="634" height="938" rx="18" fill="#fff" stroke="#ebdfdf"/>
+<rect x="35" y="39" width="27" height="5" rx="2" fill="#9d1237" stroke="none"/>
+<text x="72" y="47" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#9d1237">WIKI-SEED  /  RÉGUA DE REVISÃO</text>
+<text x="35" y="99" font-family="Arial, sans-serif" font-size="48" font-weight="700" fill="#251f21">Do sinal à ação</text>
+<text x="35" y="136" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#554b4e">Use o teste mais simples que detecta a falha.</text>
+<text x="99" y="185" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#554b4e">ETAPA E FALHA</text>
+<text x="301" y="185" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#554b4e">AVALIADOR E TESTE</text>
+<path d="M55 250V710" stroke="#dfafb9" stroke-width="2" fill="none"/>
+<rect x="80" y="210" width="545" height="92" rx="12" fill="#fcf9f8" stroke="#ebdfdf"/>
+<circle cx="55" cy="252" r="20" fill="#9d1237"/>
+<text x="55" y="259" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">01</text>
+<text x="99" y="243" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#251f21">Sinal</text>
+<text x="99" y="273" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#554b4e">Fonte fora do contexto</text>
+<text x="301" y="243" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#9d1237">Código</text>
+<text x="301" y="273" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#251f21">Confira fonte, arquivo e contexto.</text>
+<rect x="80" y="312" width="545" height="92" rx="12" fill="#fcf9f8" stroke="#ebdfdf"/>
+<circle cx="55" cy="354" r="20" fill="#9d1237"/>
+<text x="55" y="361" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">02</text>
+<text x="99" y="345" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#251f21">Momento</text>
+<text x="99" y="375" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#554b4e">Cedo ou tarde demais</text>
+<text x="301" y="345" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#9d1237">Código</text>
+<text x="301" y="375" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#251f21">Compare horários e pré-condições.</text>
+<rect x="80" y="414" width="545" height="116" rx="12" fill="#fcf9f8" stroke="#ebdfdf"/>
+<circle cx="55" cy="456" r="20" fill="#9d1237"/>
+<text x="55" y="463" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">03</text>
+<text x="99" y="447" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#251f21">Decisão</text>
+<text x="99" y="477" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#554b4e">Agir, esperar ou calar?</text>
+<text x="301" y="447" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#9d1237">Modelo de decisão · Juiz LLM</text>
+<text x="301" y="477" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#251f21">Classifique intenções recorrentes.</text>
+<text x="301" y="501" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#251f21">Julgue o contexto com uma rubrica.</text>
+<rect x="80" y="540" width="545" height="116" rx="12" fill="#fcf9f8" stroke="#ebdfdf"/>
+<circle cx="55" cy="582" r="20" fill="#9d1237"/>
+<text x="55" y="589" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">04</text>
+<text x="99" y="573" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#251f21">Limite</text>
+<text x="99" y="603" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#554b4e">Agiu sem permissão</text>
+<text x="301" y="573" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#9d1237">Código · Revisão humana</text>
+<text x="301" y="603" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#251f21">Teste regras explícitas. Uma pessoa</text>
+<text x="301" y="627" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#251f21">revisa os casos de alto impacto.</text>
+<rect x="80" y="666" width="545" height="92" rx="12" fill="#fcf9f8" stroke="#ebdfdf"/>
+<circle cx="55" cy="708" r="20" fill="#9d1237"/>
+<text x="55" y="715" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">05</text>
+<text x="99" y="699" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#251f21">Destino</text>
+<text x="99" y="729" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#554b4e">Saída no lugar errado</text>
+<text x="301" y="699" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#9d1237">Código</text>
+<text x="301" y="729" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#251f21">Valide rota e visibilidade previstas.</text>
+<rect x="35" y="784" width="590" height="110" rx="12" fill="#f5ecea" stroke="none"/>
+<text x="51" y="815" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#251f21">Como revisar uma decisão</text>
+<text x="51" y="843" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#251f21">Cenário → decisão esperada → evidência → falha.</text>
+<text x="51" y="872" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#554b4e">Use exemplos revisados por pessoas para calibrar.</text>
+<text x="35" y="923" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#554b4e">Avaliadores sugeridos. Inspiração: ByteByteGo.</text>
+</svg>

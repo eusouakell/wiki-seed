@@ -76,6 +76,8 @@ Conclusão: o resultado varia entre execuções com o modelo gratuito. Uma passa
 
 Os testes acima são exploratórios. Eles não têm uma rodada manual equivalente e não demonstram economia de tempo. A comparação controlada ainda não foi executada. O piloto assistido está registrado ao final desta página.
 
+Joana Teste é o exemplo que já vem preenchido no template. Para o piloto, use outra personagem com fontes próprias: isso permite detectar se ficaram dados ou imagens do exemplo. O retrato sintético da Joana pertence ao exemplo; não o use como foto do perfil do piloto.
+
 ### Prepare a rodada
 
 1. Use um PDF curto de uma pessoa fictícia diferente da Joana, com alguns campos preenchidos e outros ausentes, para testar tanto a personalização quanto as lacunas. Use também uma folha preenchida de onboarding para a atuação atual, os projetos e os depoimentos. No PDF ficam a identificação, o Sobre e a trajetória. Guarde as duas entradas em `ensaio/` na cópia local do piloto e não as altere entre os modos.
@@ -110,6 +112,8 @@ Para cada modo, use o tempo corrido da última linha e some o tempo humano ativo
 Relate o que aconteceu nesse perfil, nesse template e nesse ambiente. Citações dão rastreabilidade, mas não provam ganho. Estimativas de fornecedores não entram na conta. Como contexto externo, a [Wix estima 3 a 7 dias para criar um portfólio manualmente](https://pt.wix.com/blog/quanto-tempo-demora-criar-site). É uma estimativa comercial com outro escopo, não o tempo da rodada manual deste piloto. O protocolo e o checklist prontos não significam que o piloto foi executado: ele só fecha quando os dois modos forem tentados e todas as tentativas estiverem registradas.
 
 ### Piloto Lia Campos: 15/12/2026
+
+Lia Campos é a personagem fictícia desta rodada, distinta da Joana Teste. O template inicial tinha os dados e o retrato sintético da Joana; as fontes novas não incluíam foto da Lia. O resultado medido usou o retrato neutro e ficou no clone local, sem substituir o exemplo do template.
 
 Rodada `WS-2026-12-15-LIA-01`. Ordem prevista: wiki-seed e depois manual. A rodada manual não foi executada. A primeira rodada aconteceu em clone local, sem publicação, com OpenCode 1.19.6 (`opencode/deepseek-v4.1-flash-free`) em Linux, com assistência adicional por IA e checagem em Chrome. Sem participação ou revisão humana até este registro.
 

@@ -8,7 +8,7 @@ timestamp: 2026-11-25T12:00:00Z
 
 # Exercício: do PDF do LinkedIn ao seu site
 
-Objetivo: ver o caminho fonte → wiki → site com os seus dados. O site de exemplo (persona fictícia "Joana") mostra onde cada coisa vai. O visual não muda, só o conteúdo.
+Objetivo: ver o caminho fonte → wiki → site com os seus dados. O site de exemplo vem preenchido com a personagem fictícia Joana Teste e seu retrato sintético. Ele mostra onde entra cada informação. Ao personalizar, preserve o visual e substitua o conteúdo; se a nova pessoa não tiver foto nas fontes, use o retrato neutro. A [Lia Campos](ENSAIO.md#piloto-lia-campos-15122026) é a personagem do piloto independente, não do template.
 
 Antes: repositório criado a partir do template e um agente configurado (veja `onboarding.md`). A velocidade depende do agente e do tamanho do perfil.
 
@@ -25,7 +25,7 @@ Antes: repositório criado a partir do template e um agente configurado (veja `o
 3. **Lacunas.** Peça: "Liste o que o site precisa (nome, cargo, apresentação, Sobre, projetos, contato) e a wiki ainda não tem." Responda o que quiser mostrar; o resto fica como lacuna.
 4. **Site.** Peça: "Siga o AGENTS.md. Execute a operação site." A skill cobre a home (incluindo o bloco Sobre, as redes e "Ferramentas que eu uso"), `projetos`, as páginas de projeto e o rodapé. Onde a wiki não tem o dado, o texto vira `[FALTA: campo]` (nunca fica o texto da Joana). O agente entrega um relatório com preenchidos, `[FALTA]`, removidos e imagens que sobraram.
 5. **Revisão.** Abra `site/index.html` e as outras páginas no navegador. Procure "Joana", empresas, depoimentos, e-mail e links de rede do exemplo, também no rodapé. Cada ocorrência visível deve estar trocada, removida ou marcada `[FALTA]`.
-6. **Complete.** Preencha os `[FALTA]` na wiki (ou diga ao agente) e rode a operação site de novo. Se sobrar `[FALTA]` com dado que a wiki já tem, peça uma segunda passada: no teste, uma execução só nem sempre preenche tudo. O retrato do exemplo vira uma imagem neutra (`foto-pendente.svg`); coloque a sua foto em `site/img/` e ajuste o arquivo usado. Troque também as outras imagens do exemplo, o agente não mexe nelas.
+6. **Complete.** Preencha os `[FALTA]` na wiki (ou diga ao agente) e rode a operação site de novo. Se sobrar `[FALTA]` com dado que a wiki já tem, peça uma segunda passada: no teste, uma execução só nem sempre preenche tudo. Não reaproveite o retrato sintético da Joana para identificar outra pessoa. Se não houver retrato próprio, a imagem neutra (`foto-pendente.svg`) indica a lacuna; se quiser mostrar sua foto, coloque-a em `site/img/` e ajuste a referência. Troque também as outras imagens do exemplo, o agente não mexe nelas.
 7. **Publicar é decisão sua.** Nada é publicado automaticamente. Contato e dados pessoais só entram se você pedir.
 
 ## Checklist
@@ -46,4 +46,4 @@ A operação site é uma primeira versão que você revisa: não espere um site 
 
 ## Como foi testado
 
-Veja o [ensaio exploratório](ENSAIO.md#exercício-pdf--site-25112026), com o resultado e os limites, e o [protocolo de medição](ENSAIO.md#protocolo-de-medição-manual-vs-wiki-seed), ainda sem resultado comparativo.
+Veja o [ensaio exploratório](ENSAIO.md#exercício-pdf--site-25112026), com o resultado e os limites, e o [registro do piloto assistido da Lia](ENSAIO.md#piloto-lia-campos-15122026). A comparação controlada ainda não tem resultado.

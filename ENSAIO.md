@@ -72,3 +72,39 @@ Conclusão: o resultado varia entre execuções com o modelo gratuito. Uma passa
 - A cota gratuita não é publicada e a lista de modelos gratuitos muda. Não conte com isso como garantia
 - Rode uma vez antes do workshop e guarde a saída como plano B
 - Teste do exercício: um modelo, perfil curto e fictício, duas execuções do site concluídas e duas tentativas de revisão interrompidas. Não testado com PDF real exportado do LinkedIn nem com outros agentes
+## Protocolo de medição: manual vs. wiki-seed
+
+Os testes acima são exploratórios. Eles não têm uma rodada manual equivalente e não demonstram economia de tempo. A comparação abaixo ainda não foi executada.
+
+### Prepare a rodada
+
+1. Use um PDF curto de uma pessoa fictícia diferente da Joana, com alguns campos preenchidos e outros ausentes, para testar tanto a personalização quanto as lacunas. Guarde o PDF em `ensaio/` na cópia local do piloto e não altere o arquivo entre os modos.
+2. Prepare duas cópias limpas do mesmo commit do template. Nas duas, a tarefa é personalizar as mesmas páginas do portfólio, com o mesmo visual e sem publicar. Fixe a lista de páginas, o [checklist comum](EXERCICIO-SITE.md#checklist), quem executa e revisa cada modo e o limite de tempo por modo antes de começar. Não mude esses critérios durante a rodada. Faça instalação e configuração inicial antes do relógio, nos dois modos.
+3. Faça a rodada **manual** com uma pessoa lendo o PDF e editando o HTML diretamente, sem IA. Na rodada **wiki-seed**, use o mesmo PDF em `raw/` e siga PDF → ingestão → wiki → site, com revisão humana. Não deixe a ingestão fora da medição e não reutilize conteúdo feito no outro modo. Registre a ordem e a experiência de quem executou cada modo; em outra rodada, inverta a ordem com um perfil equivalente ou use pessoas com experiência parecida para reduzir o efeito de já conhecer a tarefa.
+
+### Cronometre e registre todas as tentativas
+
+- **Tempo corrido:** inicie um relógio por modo na primeira ação com o PDF. Não pause nem zere em correções, retomadas ou esperas. Pare na aprovação do checklist, no limite combinado ou se a rodada for abandonada de vez. Registre o acumulado ao fim de cada tentativa. Inclua leitura, ingestão (se houver), edição, revisão, correções e retomadas.
+- **Tempo humano ativo:** some os intervalos de trabalho da pessoa em cada tentativa, incluindo orientação do agente, conferência e correções. Não conte espera sem trabalho humano.
+- **Tempo de agente:** anote quanto tempo o agente ficou rodando em cada tentativa. Se houver execuções simultâneas, conte cada intervalo de relógio uma vez. No manual, use `não se aplica`. Tempo ativo humano e tempo de agente podem se sobrepor: não some as duas medidas para chegar ao tempo corrido.
+- **Checklist e status:** avalie cada item como aprovado ou reprovado e guarde o detalhe por ID da tentativa. Anote aprovados/total na linha ou `não avaliado` quando não houver como verificar. Use `aprovada` se todos os itens passarem, `reprovada` se a entrega foi avaliada e não passou, ou `interrompida` se parou antes de concluir. Em caso de parada, registre etapa, motivo e a última checagem verificável; mantenha essa linha mesmo quando houver retomada.
+
+### Registro de tentativas
+
+Antes da primeira tentativa de cada rodada, anote:
+
+- ID da rodada, data, ordem dos modos, quem executa e quem revisa;
+- commit do template, arquivo de entrada e seu hash SHA-256, páginas em escopo, versão do checklist (commit) e limite de tempo;
+- ambiente e, se houver agente, ferramenta, versão e modelo exato.
+
+Use uma linha por tentativa ou retomada, mantendo o mesmo ID da rodada para os dois modos do par. Os campos abaixo são um molde vazio, não resultados.
+
+| Rodada / tentativa | Modo | Etapa | Tempo corrido acumulado (min) | Humano ativo na tentativa (min) | Agente na tentativa (min) | Checklist (aprovados/total) | Status | Motivo da interrupção ou observações |
+| --- | --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| | | | | | | | | |
+
+### Leia o resultado
+
+Para cada modo, use o tempo corrido da última linha e some o tempo humano ativo das suas tentativas. Se os dois modos passarem no mesmo checklist, subtraia o valor wiki-seed do valor manual separadamente para tempo corrido e trabalho humano ativo. Se um modo não passar, registre que a comparação ficou incompleta, com o que faltou e o tempo gasto; não calcule economia.
+
+Relate o que aconteceu nesse perfil, nesse template e nesse ambiente. Citações dão rastreabilidade, mas não provam ganho. Estimativas de fornecedores não entram na conta. O protocolo e o checklist prontos não significam que o piloto foi executado: ele só fecha quando os dois modos forem tentados e todas as tentativas estiverem registradas.

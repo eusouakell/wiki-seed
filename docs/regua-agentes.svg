@@ -51,5 +51,5 @@
 <text x="51" y="815" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#251f21">Como revisar uma decisão</text>
 <text x="51" y="843" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#251f21">Cenário → decisão esperada → evidência → falha.</text>
 <text x="51" y="872" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#554b4e">Use exemplos revisados por pessoas para calibrar.</text>
-<text x="35" y="923" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#554b4e">Avaliadores sugeridos. Inspiração: ByteByteGo.</text>
+<text x="35" y="923" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#554b4e">Avaliadores sugeridos. O seed não inclui esses testes.</text>
 </svg>

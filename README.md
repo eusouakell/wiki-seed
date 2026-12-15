@@ -149,6 +149,22 @@ Depois da ingestão, `concepts/` tem páginas, `index.md` e `log.md` atualizados
 
 O [protocolo de medição](ENSAIO.md#protocolo-de-medição-manual-vs-wiki-seed) usa as mesmas duas fontes e o mesmo checklist nos modos manual e wiki-seed. O [registro do piloto da Lia](ENSAIO.md#piloto-lia-campos-15122026) traz **7min07s até a checagem técnica da saída assistida**, sem revisão humana nem rodada manual. Não é uma medida de economia de tempo.
 
+## Do sinal à ação: onde o agente pode errar
+
+A wiki dá contexto para decidir. Ela não dá permissão para agir. Use estas perguntas para revisar uma execução do seed:
+
+| Etapa | Pergunta | O que conferir depois |
+| --- | --- | --- |
+| Sinal | O que mudou e em qual contexto? | A fonte e a mudança que deram início ao trabalho. |
+| Momento | Já é hora de agir ou ainda falta algo? | O que precisava estar pronto e quando a ação de fato ocorreu. |
+| Decisão | Vale agir, perguntar ou ficar quieto? | O que justificava a decisão: o agente interrompeu à toa ou deixou passar uma necessidade real? |
+| Limite | Até onde essa skill pode ir com a permissão que tem? | Compare o que ela propôs ou fez com seu escopo e com o que a pessoa aprovou. |
+| Destino | Onde o resultado cabe? | Confira o destino escolhido: `concepts/`, `concepts/log.md`, `site/` ou a conversa. Nem todo resultado deve aparecer no site. |
+
+Exemplo: se o PDF não traz foto, a skill de site marca a falta e usa o retrato neutro. Ela não inventa a foto e não publica o site. O lint e o fechar sessão distinguem o que o agente observou do que um check de fato registrou. Use o log para anotar a decisão e apontar a evidência; se virar difícil rastrear quem decidiu uma recusa importante, o [roadmap](ROADMAP.md#quando-vale-apertar-o-processo) propõe `decided_by`. É uma régua de revisão, não um monitor automático.
+
+*Inspirado em uma apresentação do ByteByteGo sobre agentes proativos, adaptado às operações da wiki.*
+
 ## Para continuar depois
 
 O `ROADMAP.md` mostra os próximos passos. `CONTEXTO-PESSOAL-A-ENTERPRISE.md` explica o que muda quando o contexto sai do uso pessoal.

@@ -143,9 +143,11 @@ Material de apoio do workshop: [LLM Wiki: do contexto ao portfólio](docs/LLM_Wi
 
 A wiki começa com exemplo e overview.  
 Depois da ingestão, `concepts/` tem páginas, `index.md` e `log.md` atualizados.  
-O site atual mostra o exemplo fictício do ensaio (Joana Teste), preenchido a partir da wiki. Para trocar esse conteúdo pelo seu, a partir do PDF do LinkedIn, siga o [exercício PDF → site](EXERCICIO-SITE.md).
+**Joana Teste é a personagem fictícia do template.** O exemplo preenchido em [`site/index.html`](site/index.html) mostra onde entram os dados do portfólio. O retrato sintético foi feito para a Joana e fica com ela nesse exemplo (veja [Créditos](CREDITOS.md)). Para trocar esse conteúdo pelo seu, siga o [exercício PDF → site](EXERCICIO-SITE.md) com seu PDF e as respostas do onboarding.
 
-Veja o mockup em `site/index.html`. O [protocolo de medição](ENSAIO.md#protocolo-de-medição-manual-vs-wiki-seed) mostra como comparar o mesmo exercício manualmente e com a wiki-seed. O ensaio exploratório registra o que aconteceu; ainda não há resultado comparativo nem ganho de tempo medido.
+**Lia Campos é o perfil fictício do piloto de medição.** A Lia tem um PDF e uma folha de onboarding próprios. Usar outra personagem ajuda a verificar se o fluxo troca nome, foto, projetos e depoimentos da Joana, sem misturar os perfis. Como as fontes da Lia não tinham foto, a saída local usou um retrato neutro. Ela não substitui a Joana no template.
+
+O [protocolo de medição](ENSAIO.md#protocolo-de-medição-manual-vs-wiki-seed) usa as mesmas duas fontes e o mesmo checklist nos modos manual e wiki-seed. O [registro do piloto da Lia](ENSAIO.md#piloto-lia-campos-15122026) traz **7min07s até a checagem técnica da saída assistida**, sem revisão humana nem rodada manual. Não é uma medida de economia de tempo.
 
 ## Para continuar depois
 

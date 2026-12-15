@@ -10,6 +10,8 @@ timestamp: 2026-11-24T12:00:00Z
 
 Rotina de memória e limpeza. Rode depois de várias ingestões ou quando o agente notar que a wiki está grande.
 
+**O que não faz:** Não executa as propostas de mescla, arquivamento ou resumo do log sem confirmação.
+
 ## Quando rodar
 
 - Depois de 5 ou mais operações de ingest

@@ -153,6 +153,10 @@ O [protocolo de medição](ENSAIO.md#protocolo-de-medição-manual-vs-wiki-seed)
 
 A wiki dá contexto para decidir. Ela não dá permissão para agir. Use estas perguntas para revisar uma execução do seed:
 
+![Do sinal à ação: código para sinais, momento e destino; classificador ou LLM com rubrica para decisões; código e revisão humana para limites.](docs/regua-agentes.svg)
+
+Use código para regras objetivas. Um classificador treinado ajuda quando a pergunta é estreita, como identificar uma intenção recorrente. Para julgar a qualidade de uma justificativa, use um LLM com critérios escritos. Reserve revisão humana para decisões de alto impacto e para criar exemplos de referência. São opções para testar a régua, não avaliações prontas do seed.
+
 | Etapa | Pergunta | O que conferir depois |
 | --- | --- | --- |
 | Sinal | O que mudou e em qual contexto? | A fonte e a mudança que deram início ao trabalho. |
@@ -162,8 +166,6 @@ A wiki dá contexto para decidir. Ela não dá permissão para agir. Use estas p
 | Destino | Onde o resultado cabe? | Confira o destino escolhido: `concepts/`, `concepts/log.md`, `site/` ou a conversa. Nem todo resultado deve aparecer no site. |
 
 Exemplo: se o PDF não traz foto, a skill de site marca a falta e usa o retrato neutro. Ela não inventa a foto e não publica o site. O lint e o fechar sessão distinguem o que o agente observou do que um check de fato registrou. Use o log para anotar a decisão e apontar a evidência; se virar difícil rastrear quem decidiu uma recusa importante, o [roadmap](ROADMAP.md#quando-vale-apertar-o-processo) propõe `decided_by`. É uma régua de revisão, não um monitor automático.
-
-*Inspirado em uma apresentação do ByteByteGo sobre agentes proativos, adaptado às operações da wiki.*
 
 ## Para continuar depois
 

@@ -10,6 +10,8 @@ timestamp: 2026-11-24T12:00:00Z
 
 Responde perguntas usando apenas o conteúdo compilado em `concepts/`.
 
+**O que não faz:** Não ingere fontes novas nem grava uma resposta sem a aprovação da pessoa.
+
 ## Progressive disclosure
 
 1. Leia `concepts/index.md` primeiro (nível 0): ele lista os contextos da wiki

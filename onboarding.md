@@ -73,7 +73,7 @@ Uma ou duas frases sobre sua área e o que constrói ou cuida.
 
 ### 3.3 Quais temas o agente deve conhecer sobre você?
 
-Liste 2 ou 3 assuntos, projetos ou áreas relevantes.
+Liste 2 ou 3 assuntos, projetos ou áreas relevantes. Se quiser montar o portfólio, diga quais projetos destacar e, para cada um, descreva o contexto, seu papel, o que fez e o que entregou. Inclua resultados só se puder sustentá-los.
 
 > 
 
@@ -82,6 +82,12 @@ Liste 2 ou 3 assuntos, projetos ou áreas relevantes.
 Pode ser o PDF do LinkedIn ou um texto curto. Coloque em `raw/`.
 
 > 
+
+### 3.5 Quer incluir depoimentos no site? (opcional)
+
+Cole o texto autorizado para publicação, com nome e cargo ou relação profissional de quem escreveu. Pode deixar em branco. O PDF do LinkedIn não é a fonte dos depoimentos para este exercício.
+
+>
 
 ## 4. Guia das principais tarefas
 

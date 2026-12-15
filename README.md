@@ -153,6 +153,10 @@ O [protocolo de medição](ENSAIO.md#protocolo-de-medição-manual-vs-wiki-seed)
 
 A wiki dá contexto para decidir. Ela não dá permissão para agir. Use estas perguntas para revisar uma execução do seed:
 
+![Do sinal à ação: código para sinais, momento e destino; classificador ou LLM com rubrica para decisões; código e revisão humana para limites.](docs/regua-agentes.svg)
+
+Use código para regras objetivas. Um classificador treinado ajuda quando a pergunta é estreita, como identificar uma intenção recorrente. Para julgar a qualidade de uma justificativa, use um LLM com critérios escritos. Reserve revisão humana para decisões de alto impacto e para criar exemplos de referência. São opções para testar a régua, não avaliações prontas do seed.
+
 | Etapa | Pergunta | O que conferir depois |
 | --- | --- | --- |
 | Sinal | O que mudou e em qual contexto? | A fonte e a mudança que deram início ao trabalho. |

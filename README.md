@@ -167,8 +167,6 @@ Use código para regras objetivas. Um classificador treinado ajuda quando a perg
 
 Exemplo: se o PDF não traz foto, a skill de site marca a falta e usa o retrato neutro. Ela não inventa a foto e não publica o site. O lint e o fechar sessão distinguem o que o agente observou do que um check de fato registrou. Use o log para anotar a decisão e apontar a evidência; se virar difícil rastrear quem decidiu uma recusa importante, o [roadmap](ROADMAP.md#quando-vale-apertar-o-processo) propõe `decided_by`. É uma régua de revisão, não um monitor automático.
 
-*Inspirado em uma apresentação do ByteByteGo sobre agentes proativos, adaptado às operações da wiki.*
-
 ## Para continuar depois
 
 O `ROADMAP.md` mostra os próximos passos. `CONTEXTO-PESSOAL-A-ENTERPRISE.md` explica o que muda quando o contexto sai do uso pessoal.
